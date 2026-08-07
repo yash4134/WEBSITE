@@ -8,9 +8,8 @@ function Me() {
       <div className="descrip">
         <h3>About Me</h3>
         <p>
-          I’m Yashwant — an editor, photographer, and cinematographer driven by a passion for visual storytelling.
-          I love turning moments into emotions and ideas into cinematic experiences. Whether behind the lens or in the
-          edit suite, I aim to create visuals that inspire, move, and stay with people long after they’re seen.
+          Hey there, I’m Yashwant. I’m a storyteller behind the lens and in the edit suite. I create cinematic films and scroll-stopping reels shot on iPhone, then cut them to perfection in DaVinci Resolve and CapCut. I also design posters that make your brand stand out. Whether it’s emotion, aesthetics, or engagement.
+          <br/><br/>I craft visuals that don’t just look good, they feel something.
         </p>
       </div>
     </div>

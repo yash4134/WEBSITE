@@ -12,6 +12,7 @@
 }#channa{
     height:'8vh';
     width:'8vw';
+    margin-left: -1%;
 }
 @media (max-width:640px) {
     .experience{

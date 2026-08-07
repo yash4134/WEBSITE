@@ -1,10 +1,10 @@
 import React, { useEffect, useRef, useState } from "react";
 import "./Gallery.css";
 import Block1 from './assets/5.webp';
-import Block2 from './assets/2.jpg';
-import Block3 from './assets/3.jpg';
+import Block3 from './assets/2.jpg';
+import Block5 from './assets/3.jpg';
 import Block4 from './assets/4.jpg';
-import Block5 from './assets/ammadi_poster2.jpg';
+import Block2 from './assets/ammadi_poster2.jpg';
 
 const Gallery = () => {
   const galleryRef = useRef(null);
@@ -100,7 +100,7 @@ const Gallery = () => {
     >
       <h2 className="gallery-title">Through the lens...</h2>
 
-      <div className="gallery" ref={galleryRef}>
+      <div className="gallery" ref={galleryRef} style={{scale:'0.9'}}>
         <img src={Block1} alt="Work 1" />
         <img src={Block2} alt="Work 2" />
         <img src={Block3} alt="Work 3" />
